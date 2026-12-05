@@ -2,12 +2,11 @@
 
 A lightweight Bangla text sentiment classifier with an interactive Streamlit web app.
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3+-orange)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.30+-red)
-![Accuracy](https://img.shields.io/badge/Accuracy-81.6%25-brightgreen)
+Python 3.10–3.13 · scikit-learn 1.6.1 · Streamlit · **81.6% accuracy**
 
 ## Demo
+
+![Bangla Sentiment Analyzer: a Bangla sentence classified as positive with 0.92 confidence](.github/demo.webp)
 
 ## Features
 
@@ -48,9 +47,11 @@ patterns across inflections, which word-level features miss.
 
 ## Setup
 
-    git clone https://github.com/<your-username>/bangla-sentiment.git
-    cd bangla-sentiment
+    git clone https://github.com/RuHRabin/Bangla-Sentiment.git
+    cd Bangla-Sentiment
     pip install -r requirements.txt
+
+scikit-learn is pinned to 1.6.1 because the saved model in `models/` was trained with it. If you retrain the model (below), you can use a newer version.
 
 ## Train
 
@@ -87,6 +88,10 @@ Opens at http://localhost:8501
 - **scikit-learn** — TF-IDF, SGDClassifier
 - **pandas** — data handling
 - **Streamlit** — web UI
+
+## Author
+
+Made by **Rakib Ul Hasan Rabin** ([ruhrbin.site](https://ruhrbin.site), [@RuHRabin](https://x.com/RuHRabin)). Need a Python or machine-learning tool for your own data? See the [services](https://ruhrbin.site/#services).
 
 ## License
 
